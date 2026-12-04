@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="robots" content="noindex, nofollow">
+<title>Rithika, you're invited 💌</title>
+<meta property="og:title" content="Rithika, you're invited 💌">
+<meta property="og:description" content="A little something, sealed just for you.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rashakhanum07-del.github.io/rithika-bday/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffe4ec">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{font-family:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",sans-serif;background:#ffe4ec;color:#7a2e4a;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+.screen{display:none;min-height:100dvh;padding:max(28px,env(safe-area-inset-top)) 22px max(28px,env(safe-area-inset-bottom));flex-direction:column;align-items:center;text-align:center;gap:18px;animation:fade .6s ease}
+.screen.on{display:flex}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+h1{font-size:clamp(26px,7.5vw,34px);line-height:1.2;color:#d63d6f}
+p{font-size:17px;line-height:1.5}
+.btn{font:inherit;font-size:18px;font-weight:600;border:0;border-radius:999px;padding:14px 34px;background:#e84a7a;color:#fff;box-shadow:0 6px 16px #e84a7a55;cursor:pointer}
+.btn:active{transform:scale(.96)}
+.btn.ghost{background:#fff;color:#e84a7a;box-shadow:0 4px 12px #e84a7a22}
+
+/* envelope */
+#seal{justify-content:flex-start;padding-top:max(36px,env(safe-area-inset-top))}
+.env{position:relative;width:min(76vw,300px);aspect-ratio:3/2;margin:14px 0 6px;background:#ff9bb8;border-radius:14px;box-shadow:0 14px 30px #e84a7a33;perspective:800px}
+.letter{position:absolute;inset:8% 7%;background:#fff;border-radius:10px;z-index:1;display:grid;place-items:center;font-size:15px;color:#e84a7a;transition:transform .7s .5s ease}
+.pocket{position:absolute;inset:0;z-index:2;border-radius:14px;background:#ff8aac;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
+.flap{position:absolute;left:0;top:0;width:100%;height:62%;z-index:3;background:#ffb3c8;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .6s ease,z-index 0s .3s;border-radius:14px 14px 0 0}
+.wax{position:absolute;left:50%;top:62%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#e84a7a;color:#fff;display:grid;place-items:center;font-size:24px;z-index:4;transition:opacity .3s}
+.env.open .flap{transform:rotateX(180deg);z-index:0}
+.env.open .wax{opacity:0}
+.env.open .letter{transform:translateY(-58%)}
+#seal h1,#seal form{transition:opacity .4s}
+#seal.opening h1,#seal.opening form{opacity:0}
+#seal.opening .env{transform:translateY(110px);transition:transform .4s}
+.env.bob{animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+form{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;max-width:320px}
+input{font:inherit;font-size:18px;width:100%;padding:14px 18px;border-radius:16px;border:2px solid #ffb3c8;background:#fff;color:#7a2e4a;text-align:center;outline:none}
+input:focus{border-color:#e84a7a}
+.hint{min-height:22px;font-size:15px;color:#d63d6f}
+.shake{animation:shake .45s}
+@keyframes shake{20%,60%{transform:translateX(-9px)}40%,80%{transform:translateX(9px)}}
+
+/* invitation card */
+.card{background:#fff;border-radius:24px;padding:34px 24px;max-width:360px;width:100%;box-shadow:0 14px 34px #e84a7a26;border:2px dashed #ffb3c8;display:flex;flex-direction:column;gap:14px;align-items:center;margin:auto 0}
+.date{font-weight:700;color:#e84a7a;letter-spacing:.5px}
+
+/* moments */
+#moments{justify-content:center}
+.moment{width:100%;max-width:380px;display:flex;flex-direction:column;align-items:center;gap:14px;animation:fade .6s ease}
+.frame{background:#fff;padding:10px 10px 12px;border-radius:18px;box-shadow:0 12px 30px #e84a7a2b;width:100%}
+.frame img,.frame video{display:block;width:100%;max-height:62dvh;object-fit:contain;border-radius:12px;background:#ffd3df}
+.note{background:#fff;border-radius:22px;padding:34px 24px;font-size:21px;line-height:1.5;box-shadow:0 12px 30px #e84a7a2b}
+.cap{font-size:19px;font-weight:600;color:#d63d6f}
+.dots{display:flex;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:#ffb3c8}
+.dots i.on{background:#e84a7a}
+
+/* cake */
+.cake{position:relative;width:240px;height:200px;margin:40px auto 10px}
+.tier{position:absolute;left:0;right:0;bottom:0;height:110px;background:#ffb3c8;border-radius:18px 18px 12px 12px;box-shadow:inset 0 -14px #ff9bb8}
+.tier::before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:#fff;border-radius:18px 18px 40% 40%}
+.candles{position:absolute;left:0;right:0;bottom:110px;display:flex;justify-content:space-evenly}
+.candle{position:relative;width:14px;height:56px;border:0;padding:0;border-radius:4px;background:repeating-linear-gradient(45deg,#fff 0 6px,#ff8aac 6px 12px);cursor:pointer}
+.candle::after{content:"";position:absolute;left:50%;top:-30px;width:16px;height:26px;margin-left:-8px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff6b0,#ffb627 60%,#ff7b2e);animation:flick .5s infinite alternate;transition:opacity .3s}
+.candle::before{content:"";position:absolute;inset:-36px -16px 0}
+.candle.out::after{opacity:0}
+.candle.out .puff{animation:puff 1s forwards}
+.puff{position:absolute;left:50%;top:-30px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#cfc6cb;opacity:0;pointer-events:none}
+@keyframes flick{to{transform:scale(.9,1.08) rotate(3deg)}}
+@keyframes puff{0%{opacity:.8}100%{opacity:0;transform:translateY(-34px) scale(2.2)}}
+
+/* finale */
+#finale{justify-content:center}
+.love{font-size:clamp(28px,8vw,38px);font-weight:800;color:#e84a7a;margin-top:8px}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:9}
+#mute{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:10;width:42px;height:42px;border-radius:50%;border:0;background:#fff;box-shadow:0 4px 12px #e84a7a33;font-size:18px;display:none}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+
+<section id="seal" class="screen on">
+  <h1>Rithika, you're invited</h1>
+  <div class="env bob" id="env">
+    <div class="letter">a little surprise 💌</div>
+    <div class="pocket"></div>
+    <div class="flap"></div>
+    <div class="wax" aria-hidden="true">♥</div>
+  </div>
+  <form id="codeForm" autocomplete="off">
+    <label for="code">Type the secret code to open it 🔐</label>
+    <input id="code" type="text" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="secret code">
+    <button class="btn" type="submit">Open 💌</button>
+    <div class="hint" id="hint" role="status"></div>
+  </form>
+</section>
+
+<section id="invite" class="screen">
+  <div class="card">
+    <p>You're cordially invited to celebrate</p>
+    <h1>Rithika's Birthday 🎀</h1>
+    <p class="date">5 December 2026</p>
+    <p>Turn your sound on 🔊 and tap start.</p>
+    <button class="btn" id="start">Start ✨</button>
+  </div>
+</section>
+
+<section id="moments" class="screen">
+  <div id="stage"></div>
+  <div class="dots" id="dots"></div>
+  <button class="btn" id="next">Next ›</button>
+</section>
+
+<section id="cakeScreen" class="screen">
+  <h1>Make a wish 🎂</h1>
+  <p id="cakeHint">Tap each candle to blow it out</p>
+  <div class="cake">
+    <div class="candles" id="candles"></div>
+    <div class="tier"></div>
+  </div>
+</section>
+
+<section id="finale" class="screen">
+  <div class="card">
+    <h1>Happy Birthday, my girl! ❤️</h1>
+    <p>I hope life brings you all the happiness, love and success you deserve. May all your little and big wishes come true, and may you always have a reason to smile. So grateful to have you in my life. Wishing you the most beautiful year ahead. Love you! 🥹💕</p>
+    <p class="love">I will always love you more</p>
+    <p>— Rasha 💕</p>
+  </div>
+  <button class="btn ghost" id="again">Confetti again 🎉</button>
+</section>
+
+<button id="mute" aria-label="Pause music">🔊</button>
+<!-- PLACEHOLDER SONG: song.wav is a synthesized "Happy Birthday" tune. Replace with the real song. -->
+<audio id="song" src="media/song.wav" preload="none" loop></audio>
+<canvas id="confetti"></canvas>
+
+<script>
+const $ = id => document.getElementById(id);
+const CODE_HASH = "a9b327c4daaecac2eeca427bae7d4f023aa67df6bd9a4e77afd0defc5df16eb0"; // sha256 of the code, so it isn't readable in the source
+const show = id => { document.querySelectorAll(".screen").forEach(s => s.classList.toggle("on", s.id === id)); scrollTo(0, 0); };
+
+async function sha256(s) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+// keep the code box above the keyboard
+$("code").addEventListener("focus", () => setTimeout(() => $("code").scrollIntoView({ block: "center", behavior: "smooth" }), 350));
+
+$("codeForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const typed = $("code").value.toLowerCase().replace(/\s+/g, "");
+  if (await sha256(typed) !== CODE_HASH) {
+    $("hint").textContent = typed ? "Hmm, not quite 🥺 try again!" : "Psst… type the code first 💭";
+    $("codeForm").classList.remove("shake"); void $("codeForm").offsetWidth; $("codeForm").classList.add("shake");
+    return;
+  }
+  $("code").blur();
+  $("hint").textContent = "Yay! 💖";
+  $("env").classList.remove("bob");
+  $("env").classList.add("open");
+  $("seal").classList.add("opening");
+  scrollTo(0, 0);
+  setTimeout(() => show("invite"), 1700);
+});
+
+const song = $("song");
+$("start").onclick = () => {
+  song.play().catch(() => {});
+  $("mute").style.display = "block";
+  show("moments"); render();
+};
+$("mute").onclick = () => {
+  if (song.paused) { song.play(); $("mute").textContent = "🔊"; } else { song.pause(); $("mute").textContent = "🔇"; }
+};
+
+const moments = [
+  { img: "media/p1.jpg", cap: "Look at you, glowing ✨" },
+  { img: "media/p3.jpg", cap: "Look at this cutie 🥹" },
+  { vid: "media/v1.mp4", cap: "Replaying this forever 🔁" },
+  { img: "media/p4.jpg", cap: "That smile though 😊" },
+  { vid: "media/v2.mp4", cap: "Moments like these 💕" },
+  { note: "The college friendship came a long way… and it may never go back 💞" },
+  { img: "media/p2.jpg", cap: "Main character energy 😎" },
+  { vid: "media/v3.mp4", cap: "Pure happiness 🎀" },
+  { vid: "media/v4.mp4", cap: "Can't stop watching 🫶" },
+  { img: "media/p5.jpg", cap: "Simply stunning 🌿" },
+];
+let i = 0;
+$("dots").innerHTML = moments.map(() => "<i></i>").join("");
+
+function render() {
+  const m = moments[i];
+  const el = document.createElement("div");
+  el.className = "moment";
+  if (m.note) el.innerHTML = `<div class="note">${m.note}</div>`;
+  else {
+    el.innerHTML = `<div class="frame"></div><div class="cap">${m.cap}</div>`;
+    const media = document.createElement(m.img ? "img" : "video");
+    media.src = m.img || m.vid;
+    media.alt = m.cap;
+    if (m.vid) {
+      Object.assign(media, { muted: true, loop: true, autoplay: true, playsInline: true, preload: "auto" });
+      media.setAttribute("playsinline", ""); media.setAttribute("muted", "");
+      media.play().catch(() => media.controls = true); // if autoplay is blocked, let her tap play
+    }
+    el.firstChild.append(media);
+  }
+  $("stage").replaceChildren(el);
+  [...$("dots").children].forEach((d, k) => d.classList.toggle("on", k === i));
+  $("next").textContent = i === moments.length - 1 ? "Cake time 🎂" : "Next ›";
+  const nxt = moments[i + 1]; // warm up the next photo
+  if (nxt && nxt.img) new Image().src = nxt.img;
+}
+$("next").onclick = () => {
+  if (++i < moments.length) return render();
+  $("stage").replaceChildren(); // stops any playing video
+  show("cakeScreen");
+};
+
+const N = 5;
+$("candles").innerHTML = Array.from({ length: N }, () => '<button class="candle" aria-label="Blow out candle"><span class="puff"></span></button>').join("");
+let lit = N;
+$("candles").addEventListener("click", e => {
+  const c = e.target.closest(".candle");
+  if (!c || c.classList.contains("out")) return;
+  c.classList.add("out");
+  if (--lit) return;
+  $("cakeHint").textContent = "Wish made ✨";
+  setTimeout(() => { show("finale"); confetti(); }, 1300);
+});
+
+function confetti() {
+  const cv = $("confetti"), ctx = cv.getContext("2d");
+  const W = cv.width = innerWidth, H = cv.height = innerHeight;
+  const colors = ["#e84a7a", "#ff9bb8", "#ffd3df", "#ffb627", "#fff"];
+  const bits = Array.from({ length: 160 }, () => ({ x: Math.random() * W, y: -Math.random() * H, s: 6 + Math.random() * 6, v: 2 + Math.random() * 3, r: Math.random() * 6, c: colors[Math.random() * 5 | 0] }));
+  const end = performance.now() + 6000;
+  (function frame(t) {
+    ctx.clearRect(0, 0, W, H);
+    bits.forEach(b => { b.y += b.v; b.x += Math.sin(b.y / 30); b.r += .1; if (b.y > H && t < end) b.y = -10;
+      ctx.save(); ctx.translate(b.x, b.y); ctx.rotate(b.r); ctx.fillStyle = b.c; ctx.fillRect(-b.s / 2, -b.s / 4, b.s, b.s / 2); ctx.restore(); });
+    if (bits.some(b => b.y <= H)) requestAnimationFrame(frame); else ctx.clearRect(0, 0, W, H);
+  })(performance.now());
+}
+$("again").onclick = confetti;
+</script>
+</body>
+</html>
